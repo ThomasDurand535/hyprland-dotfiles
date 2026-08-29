@@ -11,6 +11,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("sh -c 'eww daemon &'")
 	hl.exec_cmd("sh -c 'hyprctl setcursor " .. cursor_theme .. "'")
 	hl.exec_cmd("sh -c 'spotify-launcher &'")
-	hl.exec_cmd("sh -c 'alacritty -t cava -e cava &'")
+	hl.exec_cmd("sh -c 'sleep 5 && alacritty -t cava -e cava &'")
 	hl.exec_cmd("sh -c 'alacritty -t tty-clock -e tty-clock -b -c -C 7 -S -n &'")
 end)
+
