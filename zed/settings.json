@@ -60,7 +60,8 @@
 			"model": "qwen2.5-coder:7b",
 		},
 		"default_model": {
-			"provider": "ollama",
+			"enable_thinking": false,
+   "provider": "ollama",
 			"model": "qwen2.5-coder:7b",
 		},
 		"model_parameters": [],
